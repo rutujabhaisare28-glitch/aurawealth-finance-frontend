@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraWealth | Premium Wealth Management & Investment Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Premium custom glassmorphism & gradients */
+        .glass-card {
+            background: rgba(24, 24, 27, 0.65);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-nav {
+            background: rgba(2, 6, 23, 0.8);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #ffffff 30%, #a1a1aa 70%, #10b981 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden">
+
+    <nav class="glass-nav fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="h-9 w-9 rounded-lg bg-gradient-to-tr from-emerald-500 to-amber-400 flex items-center justify-center font-bold text-slate-950 text-lg">A</div>
+                <span class="text-xl font-bold tracking-tight text-white">Aura<span class="text-emerald-400">Wealth</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#" class="text-white hover:text-emerald-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-emerald-400 transition-colors">About Us</a>
+                <a href="#services" class="hover:text-emerald-400 transition-colors">Services</a>
+                <a href="#solutions" class="hover:text-emerald-400 transition-colors">Solutions</a>
+                <a href="#contact" class="hover:text-emerald-400 transition-colors">Contact</a>
+            </div>
+
+            <div class="hidden md:flex items-center">
+                <a href="#contact" class="px-5 py-2.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm shadow-lg shadow-emerald-500/20 transition-all transform hover:-translate-y-0.5">
+                    Get Advisory
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-36 pb-24 md:pt-48 md:pb-32 overflow-hidden">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-[300px] h-[300px] bg-amber-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7 space-y-6 text-center md:text-left">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold tracking-wide uppercase">
+                    <span>Institutional Wealth Architecture</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-gradient">
+                    Next-Generation Wealth Engineering.
+                </h1>
+                <p class="text-base sm:text-lg text-slate-400 max-w-xl mx-auto md:mx-0 font-light leading-relaxed">
+                    Bespoke capital management, optimized mutual fund allocation, and advanced legacy planning engineered for modern investors.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4">
+                    <a href="#contact" class="w-full sm:w-auto text-center px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base shadow-xl shadow-emerald-500/10 transition-all transform hover:-translate-y-0.5">
+                        Build Your Portfolio
+                    </a>
+                    <a href="#services" class="w-full sm:w-auto text-center px-8 py-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 hover:bg-slate-850 text-white font-medium text-base transition-all">
+                        Explore Solutions
+                    </a>
+                </div>
+            </div>
+            
+            <div class="md:col-span-5 relative">
+                <div class="glass-card p-6 rounded-2xl shadow-2xl relative z-10 space-y-6 transform hover:scale-[1.01] transition-transform duration-300">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider">Aura Growth Basket v2</p>
+                            <h3 class="text-2xl font-bold mt-1">$1,482,904.<span class="text-slate-400 text-lg">82</span></h3>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-semibold">+24.8% YTD</span>
+                    </div>
+                    <div class="h-32 w-full flex items-end justify-between pt-4 relative">
+                        <div class="absolute inset-0 flex flex-col justify-between pointer-events-none opacity-10">
+                            <div class="border-b border-white w-full"></div>
+                            <div class="border-b border-white w-full"></div>
+                            <div class="border-b border-white w-full"></div>
+                        </div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[30%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[45%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[35%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[65%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[55%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500/20 rounded-t h-[85%] hover:bg-emerald-500 transition-all duration-300"></div>
+                        <div class="w-8 bg-emerald-500 rounded-t h-[100%] shadow-lg shadow-emerald-500/50"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 border-t border-slate-900 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Institutional Grade Trust</p>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Bridging Human Expertise and Algorithmic Precision.</h2>
+                    <p class="text-slate-400 font-light leading-relaxed">
+                        At AuraWealth, we manage capital preservation and compounding strategies using proprietary quantitative modeling layered with personalized macro-economic wealth structuring.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-xl">
+                        <p class="text-3xl font-extrabold text-white">$1.6B+</p>
+                        <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Assets Under Advisory</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl">
+                        <p class="text-3xl font-extrabold text-emerald-400">99.2%</p>
+                        <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Client Retention Rate</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl">
+                        <p class="text-3xl font-extrabold text-white">14+</p>
+                        <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Years Compound Experience</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl">
+                        <p class="text-3xl font-extrabold text-amber-400">Zero</p>
+                        <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider">Hidden Brokerage Fees</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-zinc-900/40 border-t border-b border-slate-900 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <p class="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Strategic Ecosystem</p>
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Bespoke Financial Capabilities</h2>
+                <p class="text-slate-400 font-light">Engineered to achieve continuous asset appreciation through risk-mitigated strategies.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-all duration-300 group hover:border-emerald-500/30">
+                    <div class="h-10 w-10 dynamic-icon rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-6 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-colors">
+                        📊
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Mutual Fund Optimizers</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Quant-backed algorithms that scan and position you into alpha-yielding structures instantly.</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-all duration-300 group hover:border-emerald-500/30">
+                    <div class="h-10 w-10 dynamic-icon rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-6 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-colors">
+                        🏛️
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Wealth Architecture</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Bespoke macro financial planning for family offices, executives, and business entities.</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-all duration-300 group hover:border-emerald-500/30">
+                    <div class="h-10 w-10 dynamic-icon rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-6 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-colors">
+                        🛡️
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Capital Protection</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Fixed income and asymmetric hedges structured to protect downside portfolio exposure.</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-all duration-300 group hover:border-emerald-500/30">
+                    <div class="h-10 w-10 dynamic-icon rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-6 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-colors">
+                        🎓
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Investor Intelligence</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Exclusive ongoing access to private premium insights, macroeconomic deep-dives, and updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-20 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5 space-y-6">
+                    <p class="text-amber-400 text-sm font-semibold tracking-wider uppercase">Tailored Matching Engine</p>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Engineered Investment Vehicles.</h2>
+                    <p class="text-slate-400 font-light leading-relaxed">
+                        We avoid standard pre-packaged investment templates. Our frameworks partition capital into clearly optimized objective vectors depending on execution horizons.
+                    </p>
+                </div>
+                <div class="md:col-span-7 space-y-4">
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-emerald-500 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-white font-bold text-base">The Dynamic Core Strategy</h4>
+                            <p class="text-slate-400 text-xs font-light mt-1">Aggressive equity baskets targeting high-growth technological disruption vectors.</p>
+                        </div>
+                        <span class="text-emerald-400 font-semibold text-sm">Targeting ~18-22% Ret</span>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl border-l-4 border-slate-700 flex justify-between items-center opacity-70 hover:opacity-100 transition-opacity">
+                        <div>
+                            <h4 class="text-white font-bold text-base">The Balanced Foundation Framework</h4>
+                            <p class="text-slate-400 text-xs font-light mt-1">Sovereign bonds layered with low-correlated alternative alpha generation systems.</p>
+                        </div>
+                        <span class="text-slate-400 font-semibold text-sm">Targeting ~10-12% Ret</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/20 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white">The Deployment Architecture</h2>
+                <p class="text-slate-400 font-light mt-2">Three frictionless milestones to onboarding institutional tier intelligence.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 relative">
+                <div class="space-y-4">
+                    <div class="text-3xl font-extrabold text-emerald-500/30">01</div>
+                    <h3 class="text-lg font-bold text-white">Discovery & Alignment</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">We audit your tax liabilities, ongoing asset allocations, and targeted lifestyle horizons.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-3xl font-extrabold text-emerald-500/30">02</div>
+                    <h3 class="text-lg font-bold text-white">Algorithmic Structural Build</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Deploying funds into automated cross-asset baskets avoiding traditional manager fees.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-3xl font-extrabold text-emerald-500/30">03</div>
+                    <h3 class="text-lg font-bold text-white">Continuous Dynamic Balancing</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Automated rebalancing systems adjustments as macroeconomic trends shift parameters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-slate-950 relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="glass-card p-8 md:p-12 rounded-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div class="text-center max-w-xl mx-auto mb-10 space-y-3">
+                    <h2 class="text-3xl font-bold tracking-tight text-white">Initiate Consultation</h2>
+                    <p class="text-slate-400 text-sm font-light">Secure private advisory onboarding. Expect a response from an executive partner within 4 hours.</p>
+                </div>
+
+                <form class="space-y-6" onsubmit="event.preventDefault(); alert('Lead saved! Premium Submission Mock Success.');">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold uppercase text-slate-400 tracking-wider">Full Name</label>
+                            <input type="text" required placeholder="John Doe" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all text-sm">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold uppercase text-slate-400 tracking-wider">Corporate Email Address</label>
+                            <input type="email" required placeholder="john@company.com" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all text-sm">
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold uppercase text-slate-400 tracking-wider">Estimated Allocation Capital Scale</label>
+                        <select class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-3 text-slate-300 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all text-sm">
+                            <option>$100,000 – $500,000</option>
+                            <option>$500,000 – $2,000,000</option>
+                            <option>$2,000,000+</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold uppercase text-slate-400 tracking-wider">Additional Directives / Objectives</label>
+                        <textarea rows="4" placeholder="Describe short-term risk goals or special tax structures required..." class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all text-sm resize-none"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-lg shadow-xl shadow-emerald-500/10 transition-all text-center tracking-wide text-sm transform hover:-translate-y-0.5">
+                        Submit Secure Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 text-xs py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 space-y-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center space-x-2">
+                    <div class="h-6 w-6 rounded bg-emerald-500 flex items-center justify-center font-bold text-slate-950 text-xs">A</div>
+                    <span class="text-sm font-bold text-white tracking-tight">AuraWealth</span>
+                </div>
+                <div class="flex space-x-6 text-slate-400">
+                    <a href="#" class="hover:text-emerald-400 transition-colors">Privacy Architecture</a>
+                    <a href="#" class="hover:text-emerald-400 transition-colors">Regulatory Filings</a>
+                    <a href="#" class="hover:text-emerald-400 transition-colors">Terms of Carriage</a>
+                </div>
+            </div>
+            <hr class="border-slate-900">
+            <div class="space-y-2 font-light text-slate-600 leading-relaxed">
+                <p>© 2026 AuraWealth Advisors LLC. All premium models, investment strategies, and performance metric projections display conceptual indicators built exclusively for user UI prototype demonstrations.</p>
+                <p>Mutual Fund structures contain dynamic market exposure risks. Review standard advisory information disclosures completely prior to deployment execution.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
